@@ -1,0 +1,41 @@
+# Data files — add your own locally, never commit raw data
+**/data/*
+!**/data/.gitkeep
+
+# Submissions — generated files, not tracked
+**/submissions/*
+!**/submissions/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Models & large files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.bin
+*.model
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
